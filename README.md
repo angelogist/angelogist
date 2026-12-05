@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Comic+Sans+MS&size=26&height=38&pause=40&color=A1A596&center=true&vCenter=true&width=900&lines=%22Feels+weird+seeing+them+like+this.%22;%22Like...+feral?+I+don't+know.%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=Comic+Sans+MS&size=26&height=38&pause=40&color=6B4167&center=true&vCenter=true&width=900&lines=%22Feels+weird+seeing+them+like+this.%22;%22Like...+feral?+I+don't+know.%22" />
 </p>
 
 <p align="center">
-<img src="https://github.com/angelogist/angelogist/blob/80809992624232ee8c202b3f589232bb8b219d95/PPSOFMBGFDIFOB.webp" width=340 />
+<img src="https://github.com/angelogist/angelogist/blob/80809992624232ee8c202b3f589232bb8b219d95/PPSOFMBGFDIFOB.webp" width=380 />
 </p>
 
 <p align="center">
