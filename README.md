@@ -16,7 +16,7 @@
 
 <p align="center">
   <sub>
-${\color{#6B4167}\text{ic:⠀sketchtastrophee⠀on⠀tumblr (♡ˊ͈ ꒳ ˋ͈)}}$
+${\color{#6B4167}\text{ic:⠀sketchtastrophee⠀on⠀tumblr⠀(♡ˊ͈ ꒳ ˋ͈)}}$
 </sub>
 </p>
 
