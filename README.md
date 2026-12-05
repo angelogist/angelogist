@@ -36,7 +36,7 @@ ${\color{#98948E}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 <a href="https://evawuffz.straw.page/">
     <img src="https://github.com/angelogist/angelogist/blob/78e4b597ea859ab4808f4584979b254cd9e1345b/willard%20straw.webp" width="100"/>
   </a>ㅤㅤ
-  <a href="https://guns.lol/meowzus">
+  <a href="https://guns.lol/puppybutch">
     <img src="https://github.com/angelogist/angelogist/blob/78e4b597ea859ab4808f4584979b254cd9e1345b/guns%20boo.webp" width="100"/>
   </a>
 </p>
