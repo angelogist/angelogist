@@ -32,12 +32,15 @@ ${\color{#98948E}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 <p align="center">
   <a href="https://kittydummy.atabook.org/">
     <img src="https://github.com/angelogist/angelogist/blob/78e4b597ea859ab4808f4584979b254cd9e1345b/wilalrd%20ata.webp" width="100"/>
-  </a>⠀⠀⠀⠀
+  </a>⠀⠀⠀
 <a href="https://evawuffz.straw.page/">
     <img src="https://github.com/angelogist/angelogist/blob/78e4b597ea859ab4808f4584979b254cd9e1345b/willard%20straw.webp" width="100"/>
-  </a>ㅤㅤ⠀
+  </a>ㅤㅤ
   <a href="https://guns.lol/meowzus">
     <img src="https://github.com/angelogist/angelogist/blob/78e4b597ea859ab4808f4584979b254cd9e1345b/guns%20boo.webp" width="100"/>
   </a>
 </p>
 
+<p align="center">
+<img src="https://github.com/angelogist/angelogist/blob/a9c7c047976e69b5a0c471f4758d54249635ad93/pw%20ico%2033.webp"width=180>
+</p>
