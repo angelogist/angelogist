@@ -33,7 +33,7 @@ ${\color{#98948E}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 </p>
 
 <p align="center">
-<img src="https://github.com/angelogist/angelogist/blob/a9c7c047976e69b5a0c471f4758d54249635ad93/pw%20ico%2033.webp"width=120> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
+<img src="https://github.com/angelogist/angelogist/blob/a9c7c047976e69b5a0c471f4758d54249635ad93/pw%20ico%2033.webp"width=150> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
 </p>
 
 <p align="center">
