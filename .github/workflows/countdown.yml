@@ -32,10 +32,10 @@ jobs:
 
           days_left = (target_date - today).days
 
-          if days_left > 0:
-              text = f"🎉 <strong>{days_left} DAYS UNTIL {name}\x27S BIRTHDAY!</strong>"
-          else:
-              text = f"🎂 <strong>TODAY IS {name}\x27S BIRTHDAY!</strong>"
+if days_left > 0:
+    text = f"<strong>{days_left} DAYS UNTIL {name}\x27S BIRTHDAY!!</strong>"
+else:
+    text = f"<strong>TODAY IS {name}\x27S BIRTHDAY!!!</strong>"
 
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
