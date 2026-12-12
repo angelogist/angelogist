@@ -44,6 +44,7 @@ ${\color{#98948E}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 
 <h1 align="center">
 <!--START_SECTION:countdown-->
+<strong>198 DAYS UNTIL PRESTON'S BIRTHDAY!</strong>
 <!--END_SECTION:countdown-->
 </h1>
 
