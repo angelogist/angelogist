@@ -1,0 +1,59 @@
+name: Update Birthday Countdown
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at 00:00 UTC
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update countdown text
+        run: |
+          python3 -c '
+          import datetime, re
+
+          month = 6
+          day = 28
+          name = "PRESTON" # Change to the person'\''s name
+
+          today = datetime.date.today()
+          target_date = datetime.date(today.year, month, day)
+
+          # If June 28 has already passed this year, target next year
+          if today > target_date:
+              target_date = datetime.date(today.year + 1, month, day)
+
+          days_left = (target_date - today).days
+
+          if days_left > 0:
+              text = f"🎉 <strong>{days_left} DAYS UNTIL {name}\x27S BIRTHDAY!</strong>"
+          else:
+              text = f"🎂 <strong>TODAY IS {name}\x27S BIRTHDAY!</strong>"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          new_content = re.sub(
+              r"<!--START_SECTION:countdown-->.*<!--END_SECTION:countdown-->",
+              f"<!--START_SECTION:countdown-->\n{text}\n<!--END_SECTION:countdown-->",
+              content,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(new_content)
+          '
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update birthday countdown" && git push)
